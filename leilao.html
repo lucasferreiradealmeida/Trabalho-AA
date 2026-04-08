@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <title>Leilão de Teste</title>
+    <style>
+        body { font-family: Arial, sans-serif; padding: 50px; }
+        .caixa-preco { background-color: #f4f4f4; padding: 20px; border-radius: 8px; width: 300px;}
+        #preco { font-size: 24px; font-weight: bold; color: green; }
+    </style>
+</head>
+<body>
+    <h1>Leilão: Placa de Vídeo RTX 4090</h1>
+    <div class="caixa-preco">
+        <p>Lance atual:</p>
+        <p>R$ <span id="preco">150.00</span></p>
+    </div>
+
+    <script>
+        // Simula alguém dando um lance a cada 8 segundos
+        setInterval(function() {
+            let elementoPreco = document.getElementById("preco");
+            let precoAtual = parseFloat(elementoPreco.innerText);
+            let novoPreco = precoAtual + 25.50; // Aumenta R$ 25,50
+            elementoPreco.innerText = novoPreco.toFixed(2);
+        }, 8000);
+    </script>
+</body>
+</html>
